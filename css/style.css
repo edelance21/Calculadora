@@ -1,0 +1,83 @@
+
+body{
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: #e8998d;
+    flex-direction: column;
+}
+
+#calculator{
+    max-width: 360px;
+    background-color: #5e6472;
+    border-radius: 1rem;
+    padding: 20px;
+    box-shadow: 6px 14px 20px rgba(0, 0, 0, 0.19);
+    border: 1px solid #03071e;
+}
+
+#display{
+    width: 100%;
+    height: 56px;
+    font-size: 20px;
+    text-align: right;
+    margin-bottom: 10px;
+    padding: 20px;
+    border-radius: 1rem;
+    color: #11001c;
+    background-color: rgba(13,27,42,0.3);
+    border: 1px solid #f1faee;
+    box-sizing: border-box;
+}
+
+.operator{
+    color: #b89453;
+    font-weight: 700;
+}
+
+#ac{
+    color: #9d0208;
+    font-weight: bold;
+}
+
+.equal{
+    width: calc(50% - 16px);
+}
+
+button{
+    width: calc(25% - 16px);
+    height: 50px;
+    font-size: 20px;
+    margin: 10px 5px;
+    border: none;
+    border-radius: 1rem;
+    float: left;
+    background-color: #7a7a7a;
+    color: #f1faee;
+    box-shadow: -1px 1px 30px -5px rgba(0, 0, 0, 0.2);
+    font-weight: 700;
+}
+
+button:hover{
+    cursor: pointer;
+}
+
+button:active{
+    transform: scale(1.05);
+    box-shadow: 0 24px 4px 1px rgba(0, 0, 0, 0.19),
+    0 1.5px 1.5px rgba(0, 0, 0, 0.23);
+}
+
+p{
+    color: #03071e;
+    font-weight: bold;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+h1{
+    font-weight: bold;
+    color: #03071e;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
